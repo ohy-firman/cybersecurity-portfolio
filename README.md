@@ -27,6 +27,9 @@ In my previous role, I monitored daily activity across 2,500+ active funded acco
 - **Analytics & Data Tools:** Excel / Google Sheets (Advanced Analytics), Metabase (BI Reporting), MetaTrader 4 (Trade Log Analytics).
 
 ### Certifications & Training
+
+- **Information Security** | Saylor University (Nov 2026)
+- **Computer Communications and Networks** | Saylor University (Oct 2026)
 - **Cybersecurity Job Connector Bootcamp (Grade A - 92.96/100)** | Dibimbing.id (Nov 2026)
 - **MVP Performer Award Cybersecurity Batch 7** | Dibimbing.id (Nov 2026)
 - **Registered Financial Planner, RFP®** | FPSB Indonesia (Oct 2026 - Sep 2028)
@@ -36,6 +39,17 @@ In my previous role, I monitored daily activity across 2,500+ active funded acco
 
 
 ## Project Experience
+
+### Featured Project: Digital Forensics Investigation Report - DibimbingShop
+* **Scope:** Digital Forensics & Incident Response (DFIR) investigation covering log analysis, unauthorized/root access indicators, database exposure, and credential handling findings.
+* **Deliverables:**
+  * [Investigation Report (English)](./project-files/featured-projects/Digital%20Forensics%20Investigation%20Report%20-%20DibimbingShop/Digital%20Forensics%20Investigation%20Report%20(English).md)
+  * [Investigation Report (Indonesia - PDF)](./project-files/featured-projects/Digital%20Forensics%20Investigation%20Report%20-%20DibimbingShop/Digital%20Forensics%20Investigation%20Report%20-%20DibimbingShop.pdf)
+  * [Evidence & Log Screenshots](./project-files/featured-projects/Digital%20Forensics%20Investigation%20Report%20-%20DibimbingShop/assets)
+
+<br><br>
+
+
 
 ### Case Study 1: Web Application Penetration Testing (SQLi & Logic Flaw)
 
