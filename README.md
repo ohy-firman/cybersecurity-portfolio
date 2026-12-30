@@ -40,16 +40,23 @@ In my previous role, I monitored daily activity across 2,500+ active funded acco
 
 ## Project Experience
 
-### Featured Project: Digital Forensics Investigation Report - DibimbingShop
+### [Featured Project] Digital Forensics Investigation Report - DibimbingShop
 * **Scope:** Digital Forensics & Incident Response (DFIR) investigation covering log analysis, unauthorized/root access indicators, database exposure, and credential handling findings.
 * **Deliverables:**
   * [Investigation Report (English)](./project-files/featured-projects/Digital%20Forensics%20Investigation%20Report%20-%20DibimbingShop/Digital%20Forensics%20Investigation%20Report%20(English).md)
   * [Investigation Report (Indonesia - PDF)](./project-files/featured-projects/Digital%20Forensics%20Investigation%20Report%20-%20DibimbingShop/Digital%20Forensics%20Investigation%20Report%20-%20DibimbingShop.pdf)
   * [Evidence & Log Screenshots](./project-files/featured-projects/Digital%20Forensics%20Investigation%20Report%20-%20DibimbingShop/assets)
 
+
+### [Case Report] Incident Response - SSH Brute Force & Active Response
+* **Scope:** Blue Team SIEM detection, Windows audit telemetry, custom XML correlation, and containment verification.
+* **Deliverables:**
+  * [Incident Response Report (English)](./project-files/case-reports/Incident%20Response%20Report%20-%20SSH%20Brute%20Force%20%26%20Active%20Response/Incident%20Response%20Report%20-%20SSH%20Brute%20Force%20%26%20Active%20Response%20(English).md)
+  * [Incident Response Report (Indonesia - PDF)](./project-files/case-reports/Incident%20Response%20Report%20-%20SSH%20Brute%20Force%20%26%20Active%20Response/Incident%20Response%20Report%20-%20SSH%20Brute%20Force%20%26%20Active%20Response.pdf)
+  * [Evidence & Log Screenshots](./project-files/case-reports/Incident%20Response%20Report%20-%20SSH%20Brute%20Force%20%26%20Active%20Response/assets)
+
+
 <br><br>
-
-
 
 ### Case Study 1: Web Application Penetration Testing (SQLi & Logic Flaw)
 
